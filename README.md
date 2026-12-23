@@ -2,6 +2,10 @@
 
 MATLAB/Simulink project for the speed control of an isotropic permanent magnet synchronous motor (PMSM) supplied by a three-phase voltage source inverter (VSI). The project combines drive simulation, field-oriented control (FOC), field weakening and embedded controller implementation targeting the Texas Instruments TMS320F28379D microcontroller.
 
+## Project context
+
+Developed as an academic electric drives project. The projected was co-conducted with: Ubaldo Vitiello, Francesco Cucciniello, Viviana Esposito, Nicola D'Armiento, Matthias Cennamo, Francesco Maria Sgambati, Lucia De Angelis.
+
 ## Project objectives
 
 - Identify the motor parameters from rated data and realistic efficiency and power factor assumptions.
@@ -132,6 +136,4 @@ Additional toolbox, compiler and hardware support dependencies may be required d
 
 This repository contains the simulation and embedded implementation source models. No independently verified simulation plots, hardware test results or timing measurements are included. Before deployment, verify the field-weakening current limits, voltage saturation and anti-windup behavior, as well as the ADC/PWM synchronization and serial communication configuration.
 
-## Project context
-
-Developed as an academic electric drives project. The original assignment and its design constraints are provided in `traccia_progetto.pdf`.
+ 
